@@ -17,8 +17,8 @@ airflow:
     # Snowflake: replace the <...> placeholders with your own account details
     - conn_id: my_snowflake_connection
       conn_type: snowflake
-      conn_login: SHUBHAM95
-      conn_password: Shubham@9325247345
+      conn_login: XXXXXXXX    #Snowflake username
+      conn_password: XXXXXXXX #Snowflake passowrd
       conn_extra:
         account: VITODOG-KF07008     # e.g. MYORG-AB12345 (URL: app.snowflake.com/myorg/ab12345)
         warehouse: COMPUTE_WH
